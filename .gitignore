@@ -1,0 +1,12 @@
+config.json
+bot_token.txt
+.env
+*.log
+*.pid
+__pycache__/
+*.pyc
+notes/*.md
+!notes/.gitkeep
+voices/*.onnx
+voices/*.json
+!voices/.gitkeep

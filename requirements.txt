@@ -1,0 +1,15 @@
+requests
+faster-whisper
+sounddevice
+PyAudioWPatch
+numpy
+piper-tts
+onnxruntime
+pystray
+Pillow
+mss
+pyautogui
+pyperclip
+psutil
+ddgs
+edge-tts
